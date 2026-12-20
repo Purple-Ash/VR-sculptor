@@ -1,0 +1,48 @@
+{
+  "phone_to_unity": [
+    {
+      "type": "set_brush",
+      "payload": {
+        "mode": "add|remove|paint",
+        "shape": "cube|sphere|box|pyramid",
+        "size": 1.5,
+        "color": "#RRGGBB",
+        "opacity": 0.71
+      }
+    },
+    {
+      "type": "get_brush_state",
+      "payload": {}
+    },
+    {
+      "type": "export_to_gcode",
+      "payload": {}
+    }
+  ],
+  "unity_to_phone": [
+    {
+      "type": "brush_state",
+      "payload": {
+        "mode": "add",
+        "shape": "cube",
+        "size": 1.5,
+        "color": "#RRGGBB",
+        "opacity": 0.71
+      }
+    },
+    {
+      "type": "export_file",
+      "payload": {
+        "filename": "model.gcode",
+        "content_base64": "..."
+      }
+    },
+    {
+      "type": "error",
+      "payload": {
+        "message": "error description"
+      }
+    }
+  ],
+  "default_websocket_port": 8765
+}
